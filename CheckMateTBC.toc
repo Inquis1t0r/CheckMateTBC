@@ -1,0 +1,7 @@
+## Interface: 20400
+## Title: CheckMateTBC
+## Notes: Smart todo list with auto-tracking for daily, weekly reset and permanent tasks
+## Author: inquis1t0r
+## Version: 1.0.0
+## SavedVariables: CheckMateTBCDB
+CheckMateTBC.lua
